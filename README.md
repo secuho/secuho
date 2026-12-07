@@ -28,7 +28,7 @@ K-Shield Jr. 및 버그헌팅 실습등 다양한 훈련들을 통해 보안 역
 |:--|:--|:--:|
 | 2025.03 ~ | 동국대학교 컴퓨터AI학부 재학 | |
 | 2025.07 ~ 11 | 창의문제해결 프로젝트 — CAI Roadmap 서버/백엔드 개발 (NEXCODE) | |
-| 2025.09 ~ 11 | Raspberry Pi Code Club Projects — SW교육기부단 (NEXCODE) | |
+| 2025.09 ~ 11 | Raspberry Pi Code Club Projects — SW교육기부단 (NEXCODE) | 🏅 이사장상 |
 | 2025.10 ~ | Redraccoon Cyber Security — BHPT 과정 | |
 | 2025.11.22 ~ 23 | 동국대 첨단융합대학 X-THON 해커톤 서버/백엔드 개발 (NEXCODE) | |
 | 2026.01 ~ 02 | IoTCOSS 세종대 사물인터넷 플랫폼 활용 개발자 챌린지 (NEXCODE) | 🏅 장려상 |
